@@ -4,6 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
+import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
@@ -40,7 +41,7 @@ public record BlockFaceTextRenderer(Font font, Vector3f vector3f) {
                 source, // MultiBufferSource
                 Font.DisplayMode.NORMAL, // DisplayMode
                 backgroundColor, // Background Color
-                pPackedLightCoords // pPackedLightsCoords
+                LightTexture.FULL_BRIGHT // pPackedLightsCoords
         );
         matrixStack.popPose();
     }
@@ -61,7 +62,7 @@ public record BlockFaceTextRenderer(Font font, Vector3f vector3f) {
         TOP((v, x, y, z) -> {
             return v.set(-x, z, -y);
         }, Axis.XP.rotationDegrees(90F)),
-        BOTTON((v, x, y, z) -> {
+        BOTTOM((v, x, y, z) -> {
             return v.set(-x, -z, y);
         }, Axis.XP.rotationDegrees(-90F));
 

@@ -1,26 +1,23 @@
 {
     "schemaVersion": 1,
     "id": "tiab",
-    "version": "6.1.0",
+    "version": "${version}",
     "name": "Time In A Bottle",
-    "description": "Allows you to tick accelerate blocks!",
+    "description": "This item allows you to accelerate the rate at which blocks tick. It passively collects time while in your inventory which you can consume by right clicking a block with it.",
     "authors": [
         "RealMangoRage",
         "haoict",
         "Asbestosstar"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+        "sources": "https://github.com/kondziux1/time-in-a-bottle"
     },
     "license": "MIT",
     "icon": "tiab.png",
     "environment": "*",
     "entrypoints": {
         "main": [
-          "org.mangorage.tiab.fabric.FabricTiabMod"
-        ],
-        "client": [
+            "org.mangorage.tiab.fabric.FabricTiabMod"
         ],
         "jei_mod_plugin": [
             "org.mangorage.tiab.common.integration.jei.TiabJeiPlugin"
@@ -35,11 +32,8 @@
     "depends": {
         "fabricloader": ">=0.15",
         "fabric-api": "*",
-        "minecraft": ">=1.20",
+        "minecraft": "1.20.1",
         "java": ">=17"
-    },
-    "suggests": {
-        "another-mod": "*"
     }
 }
   
